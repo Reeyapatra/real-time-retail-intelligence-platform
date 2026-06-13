@@ -1,0 +1,17 @@
+{
+  "event_id": "evt_1001",
+  "event_type": "ORDER_CREATED",
+  "order_id": "ord_5001",
+  "customer_id": "cust_101",
+  "product_id": "prod_201",
+  "product_name": "Wireless Mouse",
+  "category": "Electronics",
+  "customer_segment": "Premium",
+  "quantity": 2,
+  "unit_price": 25.99,
+  "total_amount": 51.98,
+  "payment_method": "Credit Card",
+  "city": "Dallas",
+  "state": "Texas",
+  "order_timestamp": "2026-06-08T21:30:00Z"
+}
