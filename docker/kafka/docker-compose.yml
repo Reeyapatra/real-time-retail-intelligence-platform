@@ -1,3 +1,4 @@
+
  services:
   kafka:
     image: apache/kafka:latest
@@ -13,4 +14,15 @@
       KAFKA_LISTENER_SECURITY_PROTOCOL_MAP: CONTROLLER:PLAINTEXT,PLAINTEXT:PLAINTEXT
       KAFKA_CONTROLLER_QUORUM_VOTERS: 1@localhost:9093
       KAFKA_OFFSETS_TOPIC_REPLICATION_FACTOR: 1
-      
+  postgres:
+    image: postgres:15
+    container_name: retail-postgres
+    environment:
+    POSTGRES_USER: retail_user
+    POSTGRES_PASSWORD: retail_pass
+    POSTGRES_DB: retail_db
+    ports:
+      - "5432:5432"
+  
+
+ 
