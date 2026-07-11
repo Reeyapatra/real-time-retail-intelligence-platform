@@ -1,1 +1,5 @@
 venv/
+# Secrets and environment-specific config — never commit real credentials
+.env
+.env.*
+!.env.example
